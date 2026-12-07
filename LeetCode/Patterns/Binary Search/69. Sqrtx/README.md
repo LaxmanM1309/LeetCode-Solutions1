@@ -8,8 +8,8 @@
 Math, Binary Search, Newton's Method
 
 ### 🚀 Performance
-- **Runtime:** 57 ms
-- **Memory:** 46.7 MB
+- **Runtime:** 1 ms
+- **Memory:** 42.7 MB
 
 ---
 
