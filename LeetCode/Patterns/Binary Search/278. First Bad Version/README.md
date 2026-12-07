@@ -8,8 +8,8 @@
 Binary Search, Interactive
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 14 ms
+- **Memory:** 41.4 MB
 
 ---
 
@@ -21,7 +21,7 @@ Suppose you have  `n`  versions  `[1, 2, ..., n]`  and you want to find out the 
 
 You are given an API  `bool isBadVersion(version)`  which returns whether  `version`  is bad. Implement a function to find the first bad version. You should minimize the number of calls to the API.
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: n = 5, bad = 4
