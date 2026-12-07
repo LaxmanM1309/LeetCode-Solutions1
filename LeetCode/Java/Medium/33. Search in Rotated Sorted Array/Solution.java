@@ -1,29 +1,47 @@
 class Solution {
-    public int findMin(int[] nums) {
-        int n = nums.length;
-        int l = 0 ;
-        int r = n - 1;
-        while(l <= r){
-            int mid = (l+r) / 2;
-            if(nums[mid] > nums[n-1])   l = mid+1;
-            else r = mid-1;
+    public int search(int[] nums, int target) {
+        int pivot = pivotIndex(nums,target);
+        if(pivot == -1){
+            return binarySearch(nums,target,0,nums.length-1);
         }
-        return l;
+        else if(nums[pivot] == target)  return pivot;
+        else{
+            if(target >= nums[0]){
+                return binarySearch(nums,target,0,pivot-1);
+            }
+            else return binarySearch(nums,target,pivot+1,nums.length-1);
+        }
+        // return -1;
     }
-    public int binarySearch(int[] nums,int left,int right,int target){
-        while(left <= right){
-            int mid = (left+right) / 2;
-            if(nums[mid] == target)  return mid;
-            else if(nums[mid] < target)  left = mid + 1;
-            else    right = mid - 1;
+    public int pivotIndex(int[] nums , int target){
+        int start = 0;
+        int end = nums.length - 1;
+        while(start <= end){
+            int mid = start + (end - start) / 2;
+            if(mid < end && nums[mid] > nums[mid+1]){
+                return mid;
+            }
+            else if(mid > start && nums[mid] < nums[mid-1]){
+                return mid-1;
+            }
+            else if(nums[mid] <= nums[start]){
+                end = mid - 1;
+            }
+            else start = mid + 1;
         }
         return -1;
     }
-    public int search(int[] nums, int target) {
-        int n = nums.length;
-        int mi = findMin(nums);
-        int ans = binarySearch(nums,0,mi-1,target);
-        if(ans != -1)   return ans;
-        else    return binarySearch(nums,mi,n-1,target);
+    public int binarySearch(int [] nums , int target , int start , int end){
+        while(start <= end){
+            int mid = start + (end - start) / 2;
+            if(nums[mid] < target){
+                start = mid + 1;
+            }
+            else if(nums[mid] > target){
+                end = mid - 1;
+            }
+            else return mid;
+        }
+        return -1;
     }
 }
