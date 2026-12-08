@@ -2,4 +2,5 @@
 Select
 user_id , 
 CONCAT(upper(substring(name,1,1)), lower(substring(name,2))) AS name
-from users;
+from users
+order by user_id;
