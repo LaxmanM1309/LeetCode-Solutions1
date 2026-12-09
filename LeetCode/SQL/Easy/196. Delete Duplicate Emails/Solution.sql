@@ -1,5 +1,5 @@
 # Write your MySQL query statement below
-delete p1
+delete p2
 from Person p1 JOIN Person p2
 on p1.email = p2.email
-where p1.id > p2.id;
+where p2.id > p1.id;
