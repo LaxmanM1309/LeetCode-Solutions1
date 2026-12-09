@@ -1,4 +1,5 @@
-select stu.student_id , stu.student_name , sub.subject_name , count(ex.subject_name) AS attended_exams
+select stu.student_id , stu.student_name , 
+    sub.subject_name , count(ex.student_id) AS attended_exams
 from Students stu CROSS JOIN Subjects sub
     LEFT JOIN Examinations ex
 on stu.student_id = ex.student_id AND
