@@ -1,17 +1,7 @@
-SELECT 
-    s.student_id, 
-    s.student_name, 
-    sb.subject_name, 
-    COUNT(e.subject_name) AS attended_exams
-FROM Students s
-CROSS JOIN Subjects sb
-LEFT JOIN Examinations e 
-    ON s.student_id = e.student_id 
-    AND sb.subject_name = e.subject_name
-GROUP BY 
-    s.student_id, 
-    s.student_name, 
-    sb.subject_name
-ORDER BY 
-    s.student_id ASC, 
-    sb.subject_name ASC;
+select stu.student_id , stu.student_name , sub.subject_name , count(ex.subject_name) AS attended_exams
+from Students stu CROSS JOIN Subjects sub
+    LEFT JOIN Examinations ex
+on stu.student_id = ex.student_id AND
+   sub.subject_name = ex.subject_name 
+group by stu.student_id , sub.subject_name 
+order by stu.student_id , sub.subject_name ;
