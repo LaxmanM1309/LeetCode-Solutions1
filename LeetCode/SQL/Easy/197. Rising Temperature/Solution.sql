@@ -1,5 +1,5 @@
 # Write your MySQL query statement below
-Select w1.id
+Select w2.id
 from Weather w1 JOIN Weather w2
-on DATEDIFF(w1.recordDate,w2.recordDate) = 1
-where w1.temperature > w2.temperature;
+on DATEDIFF(w2.recordDate,w1.recordDate) = 1
+where w1.temperature < w2.temperature;
