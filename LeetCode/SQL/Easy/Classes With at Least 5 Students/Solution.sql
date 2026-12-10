@@ -2,4 +2,5 @@
 Select class
 
 from courses
+GR
 HAVING COUNT(class) > 4;
