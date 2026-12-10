@@ -1,6 +1,5 @@
 # Write your MySQL query statement below
 Select class
-
 from courses
-GR
+GROUP BY CLASS
 HAVING COUNT(class) > 4;
