@@ -1,4 +1,6 @@
 # Write your MySQL query statement below
-Select MAX(salary) as SecondHighestSalary
+Select (Select DISTINCT salary 
 from Employee
-where Salary < (Select max(Distinct salary) from employee);
+order by salary DESC
+limit 1
+offset 1)as SecondHighestSalary
