@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 13 / 150 (8.7%)
+- **Completed:** 14 / 150 (9.3%)
 
 ---
 
@@ -174,7 +174,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Counting Bits
 - [ ] Reverse Bits
 - [ ] Missing Number
-- [ ] Sum of Two Integers
+- [x] [Sum of Two Integers](./Java/Medium/Sum of Two Integers/)
 - [ ] Reverse Integer
 
 ---
