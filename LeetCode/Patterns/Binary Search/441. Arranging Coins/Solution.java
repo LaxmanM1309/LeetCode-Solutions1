@@ -1,15 +1,16 @@
 class Solution {
     public int arrangeCoins(int n) {
         if(n == 1)  return 1;
-        int need = 1;
-        int count = 0;
-
-        while (n >= need)
-        {   
-            count++;
-            n = n - (need);
-            need++;
+        int counter =1;
+        while (n>0)
+        {
+            n = n - (counter);
+            if(n<0)
+            {
+                return counter-1;
+            }
+            counter++;
         }
-        return count;
+        return counter;
     }
 }
