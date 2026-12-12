@@ -8,8 +8,8 @@
 Math, Binary Search
 
 ### 🚀 Performance
-- **Runtime:** 5 ms
-- **Memory:** 42.7 MB
+- **Runtime:** 8 ms
+- **Memory:** 42.5 MB
 
 ---
 
