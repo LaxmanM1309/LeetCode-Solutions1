@@ -1,16 +1,14 @@
 class Solution {
+    int rob(int ind , int[] nums , int[] dp){
+        if(ind >= nums.length) return 0;
+        if(dp[ind] != -1) return dp[ind];
+        int take = nums[ind] + rob(ind + 2 , nums , dp);
+        int skip = rob(ind + 1 , nums , dp);
+        return dp[ind] = Math.max(take,skip);
+    }
     public int rob(int[] nums) {
-        int n = nums.length;
-        if(n == 1)   return nums[0];
-        if(n == 2 )   return Math.max(nums[0],nums[1]);
-        int[] dp = new int[n];
-        dp[0] = nums[0];
-        dp[1] = Math.max(nums[1] , nums[0]);
-        for(int i = 2 ; i < n ; i++){
-            int loot = nums[i] + dp[i-2];
-            int notLoot = dp[i-1];
-            dp[i] = Math.max(loot,notLoot);
-        }
-        return dp[n-1];
+        int[] dp = new int[nums.length];
+        Arrays.fill(dp , -1);
+        return rob(0,nums,dp);
     }
 }
