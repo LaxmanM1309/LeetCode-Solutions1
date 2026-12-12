@@ -22,7 +22,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [ ] Container With Most Water
 
 ### 📂 Binary
-- [x] [Sum of Two Integers](./Java/Medium/Sum of Two Integers/)
+- [x] [Sum of Two Integers](./Java/Medium/371. Sum of Two Integers/)
 - [ ] Number of 1 Bits
 - [ ] Counting Bits
 - [ ] Missing Number

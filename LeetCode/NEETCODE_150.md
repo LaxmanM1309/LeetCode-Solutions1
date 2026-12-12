@@ -174,7 +174,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Counting Bits
 - [ ] Reverse Bits
 - [ ] Missing Number
-- [x] [Sum of Two Integers](./Java/Medium/Sum of Two Integers/)
+- [x] [Sum of Two Integers](./Java/Medium/371. Sum of Two Integers/)
 - [ ] Reverse Integer
 
 ---
