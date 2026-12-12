@@ -1,6 +1,5 @@
 class Solution {
     public int[] twoSum(int[] nums, int target) {
-        HashMap<Integer,Integer> hm = new HashMap<>();
         int n = nums.length;
         int lo = 0 , hi = n - 1;
         while(lo < hi){
